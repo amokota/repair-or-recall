@@ -1,0 +1,131 @@
+{
+  "2023-12-01": {
+    "cars_and_parts": 20539,
+    "recalled_pct": 3.321,
+    "auc_model": 0.812,
+    "auc_trees": 0.804,
+    "auc_two_fact_rule": 0.746,
+    "auc_more_complaints_rule": 0.611,
+    "average_precision_model": 0.185,
+    "average_precision_two_fact_rule": 0.103,
+    "auc_never_recalled_before": 0.805,
+    "top_500_recalled_pct": 27.0,
+    "top_500_rule_recalled_pct": 17.8,
+    "bands": {
+      "low": {
+        "cars_and_parts": 17778,
+        "predicted_pct": 1.52,
+        "recalled_pct": 1.912,
+        "share_of_complaints_pct": 64.878,
+        "share_of_recalls_caught_pct": 49.853
+      },
+      "raised": {
+        "cars_and_parts": 2218,
+        "predicted_pct": 8.042,
+        "recalled_pct": 8.972,
+        "share_of_complaints_pct": 22.737,
+        "share_of_recalls_caught_pct": 29.179
+      },
+      "high": {
+        "cars_and_parts": 543,
+        "predicted_pct": 26.416,
+        "recalled_pct": 26.335,
+        "share_of_complaints_pct": 12.385,
+        "share_of_recalls_caught_pct": 20.968
+      }
+    },
+    "complaints_with_an_earlier_recall_pct": 39.126
+  },
+  "2024-12-01": {
+    "cars_and_parts": 20981,
+    "recalled_pct": 2.974,
+    "auc_model": 0.839,
+    "auc_trees": 0.84,
+    "auc_two_fact_rule": 0.769,
+    "auc_more_complaints_rule": 0.613,
+    "average_precision_model": 0.169,
+    "average_precision_two_fact_rule": 0.107,
+    "auc_never_recalled_before": 0.837,
+    "top_500_recalled_pct": 25.4,
+    "top_500_rule_recalled_pct": 13.4,
+    "bands": {
+      "low": {
+        "cars_and_parts": 17440,
+        "predicted_pct": 1.602,
+        "recalled_pct": 1.279,
+        "share_of_complaints_pct": 59.698,
+        "share_of_recalls_caught_pct": 35.737
+      },
+      "raised": {
+        "cars_and_parts": 2781,
+        "predicted_pct": 8.203,
+        "recalled_pct": 8.594,
+        "share_of_complaints_pct": 27.313,
+        "share_of_recalls_caught_pct": 38.301
+      },
+      "high": {
+        "cars_and_parts": 760,
+        "predicted_pct": 26.789,
+        "recalled_pct": 21.316,
+        "share_of_complaints_pct": 12.989,
+        "share_of_recalls_caught_pct": 25.962
+      }
+    },
+    "complaints_with_an_earlier_recall_pct": 44.039
+  },
+  "2025-12-01": {
+    "cars_and_parts": 22637,
+    "recalled_pct": 3.737,
+    "auc_model": 0.829,
+    "auc_trees": 0.836,
+    "auc_two_fact_rule": 0.784,
+    "auc_more_complaints_rule": 0.647,
+    "average_precision_model": 0.16,
+    "average_precision_two_fact_rule": 0.132,
+    "auc_never_recalled_before": 0.812,
+    "top_500_recalled_pct": 26.2,
+    "top_500_rule_recalled_pct": 22.6,
+    "bands": {
+      "low": {
+        "cars_and_parts": 18744,
+        "predicted_pct": 1.576,
+        "recalled_pct": 1.782,
+        "share_of_complaints_pct": 58.278,
+        "share_of_recalls_caught_pct": 39.48
+      },
+      "raised": {
+        "cars_and_parts": 2973,
+        "predicted_pct": 8.342,
+        "recalled_pct": 10.057,
+        "share_of_complaints_pct": 27.418,
+        "share_of_recalls_caught_pct": 35.343
+      },
+      "high": {
+        "cars_and_parts": 920,
+        "predicted_pct": 28.089,
+        "recalled_pct": 23.152,
+        "share_of_complaints_pct": 14.304,
+        "share_of_recalls_caught_pct": 25.177
+      }
+    },
+    "complaints_with_an_earlier_recall_pct": 42.582
+  },
+  "three_years_together": {
+    "low": {
+      "cars_and_parts": 53962,
+      "recalled_pct": 1.662
+    },
+    "raised": {
+      "cars_and_parts": 7972,
+      "recalled_pct": 9.245
+    },
+    "high": {
+      "cars_and_parts": 2223,
+      "recalled_pct": 23.302
+    },
+    "all": {
+      "cars_and_parts": 64157,
+      "recalled_pct": 3.354
+    }
+  }
+}
